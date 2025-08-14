@@ -1,0 +1,1675 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1625</width>
+    <height>1030</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <item row="0" column="0">
+    <widget class="QWidget" name="gridWidget" native="true">
+     <property name="styleSheet">
+      <string notr="true">background-color: rgb(238, 255, 237);
+</string>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_2">
+      <item row="0" column="0" colspan="2">
+       <layout class="QHBoxLayout" name="horizontalLayout_22">
+        <item>
+         <spacer name="horizontalSpacer_21">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>40</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_16">
+          <property name="maximumSize">
+           <size>
+            <width>381</width>
+            <height>47</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Adobe 黑体 Std R</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <italic>false</italic>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QLabel {
+    color: #333; /* 文字颜色 */
+    font-size: 25px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+    padding: 5px; /* 内边距 */
+    margin: 5px; /* 外边距 */
+    background-color: #f9f9f9; /* 背景颜色 */
+    border-radius: 3px; /* 圆角 */
+    border: 1px solid #e0e0e0; /* 边框 */
+    text-align: center; /* 文本居中 */
+}</string>
+          </property>
+          <property name="text">
+           <string>无线紫外光通信调试综合系统</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="horizontalSpacer_22">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>40</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </item>
+      <item row="1" column="0" rowspan="2">
+       <layout class="QGridLayout" name="gridLayout_4">
+        <item row="7" column="1">
+         <widget class="QPushButton" name="pushButton_7">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>停止接收语音</string>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="0">
+         <widget class="QPushButton" name="pushButton_m_7">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>开始发送图像</string>
+          </property>
+         </widget>
+        </item>
+        <item row="8" column="0">
+         <widget class="QPushButton" name="pushButton_m_12">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>开始接收图像</string>
+          </property>
+         </widget>
+        </item>
+        <item row="7" column="0">
+         <widget class="QPushButton" name="pushButton_5">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>开始接收语音</string>
+          </property>
+         </widget>
+        </item>
+        <item row="6" column="0">
+         <widget class="QPushButton" name="pushButton_m_5">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>开始接收文本</string>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="0">
+         <widget class="QPushButton" name="pushButton_3">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>开始录音</string>
+          </property>
+         </widget>
+        </item>
+        <item row="4" column="0">
+         <spacer name="verticalSpacer_30">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item row="1" column="0">
+         <widget class="QPushButton" name="pushButton_m_19">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>发送文字</string>
+          </property>
+         </widget>
+        </item>
+        <item row="8" column="1">
+         <widget class="QPushButton" name="pushButton_m_13">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>停止接收图像</string>
+          </property>
+         </widget>
+        </item>
+        <item row="10" column="0">
+         <spacer name="verticalSpacer_29">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item row="9" column="0">
+         <widget class="QPushButton" name="pushButton_m_17">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>接收文件</string>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="1">
+         <widget class="QPushButton" name="pushButton_m_6">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>停止发送图像</string>
+          </property>
+         </widget>
+        </item>
+        <item row="6" column="1">
+         <widget class="QPushButton" name="pushButton_m_14">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>停止接收文本</string>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="1">
+         <widget class="QPushButton" name="pushButton_m_15">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>发送文件</string>
+          </property>
+         </widget>
+        </item>
+        <item row="9" column="1">
+         <widget class="QPushButton" name="pushButton_m_18">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>保存文件</string>
+          </property>
+         </widget>
+        </item>
+        <item row="5" column="0">
+         <widget class="QLabel" name="label">
+          <property name="text">
+           <string/>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="1">
+         <widget class="QPushButton" name="pushButton_4">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>70</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Agency FB</family>
+            <pointsize>-1</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>停止录音</string>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="0">
+         <spacer name="verticalSpacer_31">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </item>
+      <item row="1" column="1">
+       <layout class="QHBoxLayout" name="horizontalLayout_7">
+        <item>
+         <widget class="QTextBrowser" name="textBrowser">
+          <property name="minimumSize">
+           <size>
+            <width>200</width>
+            <height>700</height>
+           </size>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>100000</width>
+            <height>700</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">background-color: rgb(227, 227, 227);
+
+font: 11pt &quot;宋体&quot;;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_m_4">
+          <property name="minimumSize">
+           <size>
+            <width>700</width>
+            <height>700</height>
+           </size>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>700</width>
+            <height>700</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">background-color: rgb(171, 255, 245);
+background-color: rgb(0, 0, 0);</string>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item row="2" column="1">
+       <layout class="QVBoxLayout" name="verticalLayout_8">
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_4">
+          <item>
+           <spacer name="horizontalSpacer_15">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="pushButton_m_28">
+            <property name="minimumSize">
+             <size>
+              <width>88</width>
+              <height>171</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>88</width>
+              <height>171</height>
+             </size>
+            </property>
+            <property name="font">
+             <font>
+              <family>Agency FB</family>
+              <pointsize>-1</pointsize>
+              <weight>75</weight>
+              <bold>true</bold>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 30px; /* 圆角 */
+    padding: 5px 7px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+    text-align: center; /* 文字居中 */
+    writing-mode: vertical-lr; /* 文字竖直显示 */
+    min-width: 70px; /* 最小宽度 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+            </property>
+            <property name="text">
+             <string>串口开</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_14">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_10">
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_2">
+              <item>
+               <spacer name="horizontalSpacer">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>40</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QPushButton" name="pushButton_m_11">
+                <property name="minimumSize">
+                 <size>
+                  <width>112</width>
+                  <height>51</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>121</width>
+                  <height>51</height>
+                 </size>
+                </property>
+                <property name="font">
+                 <font>
+                  <family>Agency FB</family>
+                  <pointsize>-1</pointsize>
+                  <weight>75</weight>
+                  <bold>true</bold>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+                </property>
+                <property name="text">
+                 <string>定时发送</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="horizontalSpacer_2">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>40</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout">
+              <item>
+               <spacer name="horizontalSpacer_4">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>40</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="lineEdit_m_3">
+                <property name="minimumSize">
+                 <size>
+                  <width>158</width>
+                  <height>41</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>221</width>
+                  <height>41</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">
+background-color: rgb(255, 255, 255);</string>
+                </property>
+                <property name="text">
+                 <string/>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="horizontalSpacer_3">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>40</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+             </layout>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_9">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_6">
+            <item>
+             <layout class="QVBoxLayout" name="verticalLayout_18">
+              <item>
+               <widget class="QPushButton" name="pushButton_11">
+                <property name="minimumSize">
+                 <size>
+                  <width>109</width>
+                  <height>51</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>109</width>
+                  <height>51</height>
+                 </size>
+                </property>
+                <property name="font">
+                 <font>
+                  <family>Agency FB</family>
+                  <pointsize>-1</pointsize>
+                  <weight>75</weight>
+                  <bold>true</bold>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+                </property>
+                <property name="text">
+                 <string>刷新串口</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <layout class="QVBoxLayout" name="verticalLayout_19">
+              <item>
+               <widget class="QComboBox" name="comboBox_2">
+                <property name="minimumSize">
+                 <size>
+                  <width>109</width>
+                  <height>41</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>109</width>
+                  <height>41</height>
+                 </size>
+                </property>
+                <property name="font">
+                 <font>
+                  <family>Agency FB</family>
+                  <pointsize>12</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QComboBox {
+	background-color:rgb(241, 241, 241);
+}</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_10">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_17">
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_19">
+              <item>
+               <widget class="QLabel" name="label_7">
+                <property name="minimumSize">
+                 <size>
+                  <width>81</width>
+                  <height>40</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>81</width>
+                  <height>40</height>
+                 </size>
+                </property>
+                <property name="font">
+                 <font>
+                  <family>Adobe Heiti Std</family>
+                  <pointsize>-1</pointsize>
+                  <weight>75</weight>
+                  <italic>false</italic>
+                  <bold>true</bold>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLabel {
+    color: #333; /* 文字颜色 */
+    font-size: 20px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+
+
+    min-height: 40px; /* 最小高度 */
+    max-height: 40px; /* 最大高度 */
+}</string>
+                </property>
+                <property name="text">
+                 <string>加密方式</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <layout class="QVBoxLayout" name="verticalLayout_2">
+              <item>
+               <widget class="QComboBox" name="comboBox_code">
+                <property name="minimumSize">
+                 <size>
+                  <width>109</width>
+                  <height>41</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>109</width>
+                  <height>41</height>
+                 </size>
+                </property>
+                <property name="font">
+                 <font>
+                  <family>Agency FB</family>
+                  <pointsize>12</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QComboBox {
+	background-color:rgb(241, 241, 241);
+}</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_5">
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_5">
+              <item>
+               <widget class="QLabel" name="label_3">
+                <property name="minimumSize">
+                 <size>
+                  <width>60</width>
+                  <height>40</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>80</width>
+                  <height>40</height>
+                 </size>
+                </property>
+                <property name="font">
+                 <font>
+                  <family>Adobe Heiti Std</family>
+                  <pointsize>-1</pointsize>
+                  <weight>75</weight>
+                  <italic>false</italic>
+                  <bold>true</bold>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLabel {
+    color: #333; /* 文字颜色 */
+    font-size: 14px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+
+
+    min-height: 40px; /* 最小高度 */
+    max-height: 40px; /* 最大高度 */
+}</string>
+                </property>
+                <property name="text">
+                 <string>采样率：</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="lineEdit">
+                <property name="minimumSize">
+                 <size>
+                  <width>109</width>
+                  <height>41</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>111</width>
+                  <height>41</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(255, 255, 255);</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_11">
+              <item>
+               <widget class="QLabel" name="label_4">
+                <property name="minimumSize">
+                 <size>
+                  <width>60</width>
+                  <height>40</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>80</width>
+                  <height>40</height>
+                 </size>
+                </property>
+                <property name="font">
+                 <font>
+                  <family>Adobe Heiti Std</family>
+                  <pointsize>-1</pointsize>
+                  <weight>75</weight>
+                  <italic>false</italic>
+                  <bold>true</bold>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLabel {
+    color: #333; /* 文字颜色 */
+    font-size: 14px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+
+
+    min-height: 40px; /* 最小高度 */
+    max-height: 40px; /* 最大高度 */
+}</string>
+                </property>
+                <property name="text">
+                 <string>波特率：</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="lineEdit_2">
+                <property name="minimumSize">
+                 <size>
+                  <width>109</width>
+                  <height>41</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>109</width>
+                  <height>41</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(255, 255, 255);</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_11">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_7">
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_12">
+              <item>
+               <widget class="QLabel" name="label_5">
+                <property name="minimumSize">
+                 <size>
+                  <width>75</width>
+                  <height>40</height>
+                 </size>
+                </property>
+                <property name="font">
+                 <font>
+                  <family>Adobe Heiti Std</family>
+                  <pointsize>-1</pointsize>
+                  <weight>75</weight>
+                  <italic>false</italic>
+                  <bold>true</bold>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLabel {
+    color: #333; /* 文字颜色 */
+    font-size: 14px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+
+
+    min-height: 40px; /* 最小高度 */
+    max-height: 40px; /* 最大高度 */
+}</string>
+                </property>
+                <property name="text">
+                 <string>图片质量：</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QSpinBox" name="spinBox_m_1">
+                <property name="minimumSize">
+                 <size>
+                  <width>81</width>
+                  <height>51</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QSpinBox {
+    color: #333; /* 文字颜色 */
+    font-size: 14px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+    padding: 2px 5px; /* 内边距，垂直2像素，水平5像素 */
+    margin: 5px; /* 外边距 */
+    background-color: #f9f9f9; /* 背景颜色 */
+    border-radius: 3px; /* 圆角 */
+    border: 1px solid #e0e0e0; /* 边框 */
+    min-height: 35px; /* 最小高度 */
+    max-height: 35px; /* 最大高度 */
+}
+
+</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_13">
+              <item>
+               <widget class="QLabel" name="label_6">
+                <property name="minimumSize">
+                 <size>
+                  <width>75</width>
+                  <height>40</height>
+                 </size>
+                </property>
+                <property name="font">
+                 <font>
+                  <family>Adobe Heiti Std</family>
+                  <pointsize>-1</pointsize>
+                  <weight>75</weight>
+                  <italic>false</italic>
+                  <bold>true</bold>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLabel {
+    color: #333; /* 文字颜色 */
+    font-size: 14px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+
+
+    min-height: 40px; /* 最小高度 */
+    max-height: 40px; /* 最大高度 */
+}</string>
+                </property>
+                <property name="text">
+                 <string>图片尺寸：</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QSpinBox" name="spinBox_m_2">
+                <property name="minimumSize">
+                 <size>
+                  <width>81</width>
+                  <height>51</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QSpinBox {
+    color: #333; /* 文字颜色 */
+    font-size: 14px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+    padding: 2px 5px; /* 内边距，垂直2像素，水平5像素 */
+    margin: 5px; /* 外边距 */
+    background-color: #f9f9f9; /* 背景颜色 */
+    border-radius: 3px; /* 圆角 */
+    border: 1px solid #e0e0e0; /* 边框 */
+    min-height: 35px; /* 最小高度 */
+    max-height: 35px; /* 最大高度 */
+}
+
+</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_12">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="pushButton_m_27">
+            <property name="minimumSize">
+             <size>
+              <width>88</width>
+              <height>151</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>91</width>
+              <height>151</height>
+             </size>
+            </property>
+            <property name="font">
+             <font>
+              <family>Agency FB</family>
+              <pointsize>-1</pointsize>
+              <weight>75</weight>
+              <bold>true</bold>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 30px; /* 圆角 */
+    padding: 5px 7px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+    text-align: center; /* 文字居中 */
+    writing-mode: vertical-lr; /* 文字竖直显示 */
+    min-width: 70px; /* 最小宽度 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+            </property>
+            <property name="text">
+             <string>统计</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_13">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_3">
+            <item>
+             <spacer name="verticalSpacer_27">
+              <property name="orientation">
+               <enum>Qt::Vertical</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>20</width>
+                <height>40</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+            <item>
+             <widget class="QWidget" name="widget_m_2" native="true">
+              <property name="minimumSize">
+               <size>
+                <width>300</width>
+                <height>169</height>
+               </size>
+              </property>
+              <property name="maximumSize">
+               <size>
+                <width>10000</width>
+                <height>169</height>
+               </size>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">background-color: rgb(235, 255, 249);
+background-color: rgb(0, 0, 0);</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="verticalSpacer_28">
+              <property name="orientation">
+               <enum>Qt::Vertical</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>20</width>
+                <height>40</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_16">
+          <item>
+           <widget class="QPushButton" name="pushButton_m_25">
+            <property name="minimumSize">
+             <size>
+              <width>121</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>121</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">QPushButton {
+    background-color: #f0f8ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    border: 2px solid #add8e6; /* 浅蓝色边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 20px; /* 内边距 */
+    font-size: 16px; /* 字体大小 */
+    font-weight: bold; /* 字体加粗 */
+}
+
+QPushButton:hover {
+    background-color: #e6e6fa; /* 鼠标悬停时的背景颜色 */
+    border-color: #9fb6cd; /* 鼠标悬停时的边框颜色 */
+}
+
+QPushButton:pressed {
+    background-color: #d8bfd8; /* 按下时的背景颜色 */
+    border-color: #8a2be2; /* 按下时的边框颜色 */
+}</string>
+            </property>
+            <property name="text">
+             <string>选择文件:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="label_m_6">
+            <property name="minimumSize">
+             <size>
+              <width>651</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>10002000</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">QLabel {
+    background-color: white;
+}
+</string>
+            </property>
+            <property name="text">
+             <string>未选择文件</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
